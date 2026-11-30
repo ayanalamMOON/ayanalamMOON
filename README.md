@@ -265,6 +265,10 @@ Latest default-branch checks, release metadata, and declared licenses for the se
 <!-- PROJECTS-START -->
 **Recently Updated Projects:**
 
+- **[Qrypt](https://github.com/ayanalamMOON/Qrypt)** — Description not provided yet.
+  
+  `TypeScript` · *Updated Today*
+
 - **[Shader-Alchemist](https://github.com/ayanalamMOON/Shader-Alchemist)** — Agentic WebGPU/WGSL shader synthesis, validation, GPU profiling, and iterative optimization.
   
   `Python` · *Updated 1 month ago* · `WebGPU` · `WGSL` · `GPU Computing`
@@ -285,11 +289,7 @@ Latest default-branch checks, release metadata, and declared licenses for the se
   
   `HTML` · *Updated 3 months ago*
 
-- **[Cortexta](https://github.com/ayanalamMOON/Cortexta)** — Local-first developer-memory runtime with semantic retrieval and context management for coding workflows.
-  
-  `TypeScript` · *Updated 3 months ago* · `Developer Tools` · `Memory Runtime`
-
-*Last updated: November 29, 2026 at 07:42 UTC*
+*Last updated: November 30, 2026 at 08:43 UTC*
 <!-- PROJECTS-END -->
 
 ---
