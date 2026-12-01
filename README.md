@@ -267,29 +267,29 @@ Latest default-branch checks, release metadata, and declared licenses for the se
 
 - **[Qrypt](https://github.com/ayanalamMOON/Qrypt)** — Description not provided yet.
   
-  `TypeScript` · *Updated Today*
+  `TypeScript` · *Updated Yesterday*
 
 - **[Shader-Alchemist](https://github.com/ayanalamMOON/Shader-Alchemist)** — Agentic WebGPU/WGSL shader synthesis, validation, GPU profiling, and iterative optimization.
   
-  `Python` · *Updated 1 month ago* · `WebGPU` · `WGSL` · `GPU Computing`
+  `Python` · *Updated 2 months ago* · `WebGPU` · `WGSL` · `GPU Computing`
 
 - **[NeuroswarmAutoml](https://github.com/ayanalamMOON/NeuroswarmAutoml)** — Hardware-aware neural architecture search that co-evolves network topologies and hyperparameters under latency and FLOP constraints.
   
-  `Python` · *Updated 2 months ago* · `AutoML` · `Neural Architecture Search`
+  `Python` · *Updated 3 months ago* · `AutoML` · `Neural Architecture Search`
 
 - **[Helios](https://github.com/ayanalamMOON/Helios)** — Go backend framework with durable storage, authentication, RBAC, rate limiting, background jobs, and reverse-proxy capabilities.
   
-  `Go` · *Updated 2 months ago* · `Go` · `Backend Systems`
+  `Go` · *Updated 3 months ago* · `Go` · `Backend Systems`
 
 - **[aletheia](https://github.com/ayanalamMOON/aletheia)** — Document perception for AI coding agents, including OCR, layout analysis, and table extraction.
   
-  `Python` · *Updated 2 months ago* · `Document AI` · `Developer Tools`
+  `Python` · *Updated 3 months ago* · `Document AI` · `Developer Tools`
 
 - **[polyglot-app](https://github.com/ayanalamMOON/polyglot-app)** — Description not provided yet.
   
-  `HTML` · *Updated 3 months ago*
+  `HTML` · *Updated 4 months ago*
 
-*Last updated: November 30, 2026 at 08:43 UTC*
+*Last updated: December 01, 2026 at 16:16 UTC*
 <!-- PROJECTS-END -->
 
 ---
