@@ -231,16 +231,7 @@ flowchart LR
 An automatically refreshed index of recent default-branch engineering activity. Entries link to source commits; the feed does not invent experiment results or performance claims. Use the [experiment write-up template](./engineering-notebook/EXPERIMENT_TEMPLATE.md) for reproducible investigations.
 
 <!-- ENGINEERING-NOTEBOOK-START -->
-Automatically indexed from the configured repositories' default branches, covering the last 60 days.
-
-- **2026-10-09 · Change · [Shader Alchemist](https://github.com/ayanalamMOON/Shader-Alchemist)** — [Correct display math delimiters for GitHub Markdown](https://github.com/ayanalamMOON/Shader-Alchemist/commit/76c778ee31c825a7170a5bf2fc39f77904b496b8)
-- **2026-10-09 · Change · [Shader Alchemist](https://github.com/ayanalamMOON/Shader-Alchemist)** — [Fix Markdown math delimiters for GitHub rendering](https://github.com/ayanalamMOON/Shader-Alchemist/commit/ba2554cfdb35eef529661382ae17fcf6d638d8eb)
-- **2026-10-09 · Change · [Shader Alchemist](https://github.com/ayanalamMOON/Shader-Alchemist)** — [Fix Markdown code formatting in alignment rules](https://github.com/ayanalamMOON/Shader-Alchemist/commit/d44c846c238357c76a5308d632ba26096bc591ef)
-- **2026-10-09 · Change · [Shader Alchemist](https://github.com/ayanalamMOON/Shader-Alchemist)** — [Expand WGSL memory alignment rules with equations and diagrams](https://github.com/ayanalamMOON/Shader-Alchemist/commit/421d9b3ef8875cb54479e63b580f8958f29ba2b0)
-- **2026-10-09 · Change · [Shader Alchemist](https://github.com/ayanalamMOON/Shader-Alchemist)** — [Document Apache-2.0 project license](https://github.com/ayanalamMOON/Shader-Alchemist/commit/7ff486c98b9103b73e2674e8e789661b05afa419)
-- **2026-10-09 · Change · [Shader Alchemist](https://github.com/ayanalamMOON/Shader-Alchemist)** — [Add Apache License 2.0](https://github.com/ayanalamMOON/Shader-Alchemist/commit/17d0fb9cd886369555ac1fef9a4ba24acbaf1e48)
-
-Labels are inferred from commit subjects and are navigation hints only. This feed does not claim that a benchmark, experiment, or correctness result passed.
+No default-branch commits were found in the last 60 days across the configured projects. Explore historical development through the repository links in the architecture gallery.
 <!-- ENGINEERING-NOTEBOOK-END -->
 
 ### Verified Project Health
@@ -289,7 +280,7 @@ Latest default-branch checks, release metadata, and declared licenses for the se
   
   `HTML` · *Updated 4 months ago*
 
-*Last updated: December 08, 2026 at 11:01 UTC*
+*Last updated: December 09, 2026 at 11:42 UTC*
 <!-- PROJECTS-END -->
 
 ---
